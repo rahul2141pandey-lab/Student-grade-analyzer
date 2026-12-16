@@ -1,0 +1,84 @@
+# Student Grade Analyzer - Week 1 Internship Task
+
+SUBJECTS = ["Maths", "English", "Science", "Computer", "Hindi"]
+MAX_MARKS = 100
+PASS_MARK = 40
+
+
+def get_grade(average):
+    if average >= 80:
+        return "A"
+    elif average >= 70:
+        return "B"
+    elif average >= 60:
+        return "C"
+    elif average >= 50:
+        return "D"
+    return "F"
+
+
+def input_marks():
+    marks = {}
+    for subject in SUBJECTS:
+        while True:
+            try:
+                value = float(input(f"Enter {subject} marks (0-{MAX_MARKS}): "))
+                if 0 <= value <= MAX_MARKS:
+                    marks[subject] = value
+                    break
+                print(f"Marks must be between 0 and {MAX_MARKS}.")
+            except ValueError:
+                print("Please enter a valid number.")
+    return marks
+
+
+def analyze(marks):
+    total = sum(marks.values())
+    average = total / len(marks)
+    failed = [subject for subject, mark in marks.items() if mark < PASS_MARK]
+    return {
+        "total": total,
+        "average": average,
+        "grade": get_grade(average),
+        "status": "PASS" if not failed else "FAIL",
+        "failed": failed,
+    }
+
+
+def print_report(name, marks, result):
+    print("\n" + "=" * 35)
+    print(f"Performance Report: {name}")
+    print("=" * 35)
+    for subject, mark in marks.items():
+        print(f"{subject:<12}{mark:>8.2f}")
+    print("-" * 35)
+    print(f"{'Total':<12}{result['total']:>8.2f}")
+    print(f"{'Average':<12}{result['average']:>8.2f}")
+    print(f"{'Grade':<12}{result['grade']:>8}")
+    print(f"{'Status':<12}{result['status']:>8}")
+    if result["failed"]:
+        print("Failed in:", ", ".join(result["failed"]))
+    print("=" * 35)
+
+
+def main():
+    students = {}
+    count = int(input("How many students? "))
+
+    for _ in range(count):
+        name = input("\nEnter student name: ")
+        students[name] = input_marks()
+
+    results = {}
+    for name, marks in students.items():
+        results[name] = analyze(marks)
+        print_report(name, marks, results[name])
+
+    passed = [n for n, r in results.items() if r["status"] == "PASS"]
+    best = max(results, key=lambda n: results[n]["average"])
+    print(f"\nClass Summary: {len(passed)}/{count} passed")
+    print(f"Top student: {best} (Average: {results[best]['average']:.2f})")
+
+
+if __name__ == "__main__":
+    main()
