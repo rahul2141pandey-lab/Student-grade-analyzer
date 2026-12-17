@@ -1,0 +1,221 @@
+order_id,order_date,product,category,city,quantity,unit_price
+2026010000,2026-01-22,Laptop,Electronics,Delhi,5.0,
+2026010001,2026-01-20,Laptop,Electronics,Mumbai,5.0,50535.95
+2026010002,2026-01-22,Desk Lamp,Furniture,Mumbai,1.0,1268.66
+2026010003,2026-01-13,Notebook,Stationery,Amritsar,5.0,146.12
+2026010004,2026-01-19,Notebook,Stationery,Mumbai,3.0,159.68
+2026010005,2026-01-07,Backpack,Accessories,Pune,1.0,1516.38
+2026010006,2026-01-24,Notebook,Stationery,Amritsar,4.0,153.95
+2026010007,2026-01-10,Desk Lamp,Furniture,Delhi,5.0,1312.97
+2026010008,2026-01-22,Desk Lamp,Furniture,Jalandhar,3.0,1126.71
+2026010009,2026-01-02,Backpack,Accessories,Bengaluru,4.0,1396.29
+2026010010,2026-01-21,Pen Pack,Stationery,Delhi,2.0,131.22
+2026010011,2026-01-11,Pen Pack,Stationery,Chennai,1.0,119.27
+2026010012,2026-01-04,Backpack,Accessories,Jalandhar,2.0,1492.71
+2026010013,2026-01-19,Office Chair,Furniture,Amritsar,5.0,7899.44
+2026010014,2026-01-20,Desk Lamp,Furniture,Chennai,5.0,1154.97
+2026010015,2026-01-23,Backpack,Accessories,Pune,2.0,1466.24
+2026010016,2026-01-20,Smartphone,Electronics,Chennai,1.0,23198.76
+2026010017,2026-01-01,Notebook,Stationery,Chennai,4.0,158.61
+2026010018,2026-01-20,Backpack,Accessories,Mumbai,3.0,1584.22
+2026010019,2026-01-16,Office Chair,Furniture,Amritsar,1.0,7423.68
+2026010020,2026-01-19,Backpack,Accessories,Chennai,3.0,1491.33
+2026010021,2026-01-22,Laptop,Electronics,Mumbai,3.0,56481.9
+2026010022,2026-01-16,Laptop,Electronics,,,52843.45
+2026010023,2026-01-13,Headphones,Accessories,Jalandhar,3.0,2357.29
+2026010024,2026-01-24,Pen Pack,Stationery,Chennai,1.0,113.61
+2026010025,2026-01-08,Notebook,Stationery,Delhi,4.0,143.81
+2026010026,2026-01-16,Smartphone,Electronics,Pune,4.0,26419.49
+2026010027,2026-01-12,Backpack,Accessories,Jalandhar,1.0,1594.21
+2026010028,2026-01-01,Headphones,Accessories,Chennai,4.0,2295.02
+2026010029,2026-01-13,Desk Lamp,Furniture,Pune,3.0,1118.71
+2026010030,2026-01-05,Pen Pack,Stationery,Delhi,3.0,124.71
+2026010031,2026-01-11,Smartphone,Electronics,Bengaluru,4.0,24007.56
+2026010032,2026-01-11,Office Chair,Furniture,Jalandhar,1.0,7340.24
+2026010033,2026-01-27,Headphones,Accessories,Delhi,4.0,2704.29
+2026010034,2026-01-08,Backpack,Accessories,Jalandhar,4.0,1640.75
+2026010035,2026-01-21,Headphones,Accessories,Bengaluru,2.0,2474.68
+2026010036,2026-01-03,Laptop,Electronics,Amritsar,3.0,59428.63
+2026010037,2026-01-06,Desk Lamp,Furniture,Chennai,3.0,1153.43
+2026010038,2026-01-05,Office Chair,Furniture,Ludhiana,4.0,8570.58
+2026010039,2026-01-21,Backpack,Accessories,Jalandhar,4.0,1479.63
+2026010040,2026-01-17,Smartphone,Electronics,Bengaluru,1.0,25749.23
+2026010041,2026-01-12,Notebook,Stationery,Amritsar,3.0,136.25
+2026010042,2026-01-10,Smartphone,Electronics,Bengaluru,1.0,23222.62
+2026010043,2026-01-17,Smartphone,Electronics,Jalandhar,5.0,23352.96
+2026010044,2026-01-17,Pen Pack,Stationery,Mumbai,3.0,116.32
+2026010045,2026-01-01,Headphones,Accessories,Delhi,3.0,2729.28
+2026010046,2026-01-22,Backpack,Accessories,Jalandhar,3.0,1374.82
+2026010047,2026-01-14,Desk Lamp,Furniture,Amritsar,3.0,1305.08
+2026010048,2026-01-14,Office Chair,Furniture,Pune,2.0,7627.16
+2026010049,2026-01-15,Office Chair,Furniture,Jalandhar,1.0,7902.26
+2026010050,2026-01-24,Headphones,Accessories,Mumbai,1.0,2698.08
+2026010051,2026-01-16,Headphones,Accessories,Bengaluru,4.0,2304.29
+2026010052,2026-01-08,Laptop,Electronics,Bengaluru,4.0,56753.65
+2026010053,2026-01-22,Pen Pack,Stationery,Mumbai,5.0,110.59
+2026010054,2026-01-07,Pen Pack,Stationery,Amritsar,3.0,108.9
+2026010055,2026-01-11,Office Chair,Furniture,Delhi,5.0,8527.66
+2026010056,2026-01-09,Pen Pack,Stationery,Bengaluru,2.0,130.87
+2026010057,2026-01-15,Office Chair,Furniture,Pune,5.0,
+2026010058,2026-01-05,Smartphone,Electronics,Jalandhar,3.0,22724.55
+2026010059,2026-01-28,Pen Pack,Stationery,Ludhiana,4.0,129.4
+2026010060,2026-01-25,Notebook,Stationery,Ludhiana,3.0,
+2026010061,2026-01-09,Backpack,Accessories,Jalandhar,4.0,1581.6
+2026010062,2026-01-11,Backpack,Accessories,,4.0,1378.34
+2026010063,2026-01-08,Backpack,Accessories,Pune,2.0,1631.04
+2026010064,2026-01-04,Laptop,Electronics,Pune,1.0,58642.24
+2026010065,2026-01-06,Desk Lamp,Furniture,,5.0,1223.85
+2026010066,2026-01-06,Laptop,Electronics,Pune,4.0,52913.56
+2026010067,2026-01-28,Headphones,Accessories,Delhi,1.0,2500.37
+2026010068,2026-01-01,Pen Pack,Stationery,Jalandhar,1.0,113.51
+2026010069,2026-01-19,Laptop,Electronics,Jalandhar,3.0,50840.16
+2026010070,2026-01-20,Pen Pack,Stationery,Delhi,1.0,121.95
+2026010071,2026-01-23,Notebook,Stationery,Ludhiana,4.0,156.46
+2026010072,2026-01-04,Notebook,Stationery,Mumbai,5.0,138.71
+2026010073,2026-01-12,Laptop,Electronics,Amritsar,3.0,52810.44
+2026010074,2026-01-19,Office Chair,Furniture,Mumbai,2.0,8729.0
+2026010075,2026-01-26,Pen Pack,Stationery,Mumbai,3.0,108.6
+2026010076,2026-01-18,Smartphone,Electronics,Bengaluru,1.0,23029.49
+2026010077,2026-01-12,Desk Lamp,Furniture,Amritsar,3.0,1311.9
+2026010078,2026-01-27,Smartphone,Electronics,Delhi,3.0,26521.8
+2026010079,2026-01-22,Desk Lamp,Furniture,Bengaluru,1.0,1084.28
+2026010080,2026-01-24,Headphones,Accessories,,2.0,2648.41
+2026010081,2026-01-15,Headphones,Accessories,Pune,5.0,2553.01
+2026010082,2026-01-17,Notebook,Stationery,Ludhiana,2.0,147.38
+2026010083,2026-01-12,Pen Pack,Stationery,,5.0,123.65
+2026010084,2026-01-13,Headphones,Accessories,Jalandhar,2.0,2373.92
+2026010085,2026-01-21,Pen Pack,Stationery,Pune,1.0,127.6
+2026010086,2026-01-02,Pen Pack,Stationery,Jalandhar,1.0,122.27
+2026010087,2026-01-24,Smartphone,Electronics,Pune,1.0,24051.67
+2026010088,2026-01-26,Pen Pack,Stationery,Amritsar,2.0,111.97
+2026010089,2026-01-05,Office Chair,Furniture,Mumbai,1.0,7384.78
+2026010090,2026-01-02,Desk Lamp,Furniture,Chennai,1.0,1121.91
+2026010091,2026-01-17,Backpack,Accessories,Chennai,,1554.21
+2026010092,2026-01-09,Notebook,Stationery,Bengaluru,5.0,150.14
+2026010093,2026-01-24,Notebook,Stationery,Delhi,1.0,136.3
+2026010094,2026-01-07,Pen Pack,Stationery,Bengaluru,3.0,113.99
+2026010095,2026-01-12,Pen Pack,Stationery,Ludhiana,2.0,109.18
+2026010096,2026-01-15,Pen Pack,Stationery,Ludhiana,5.0,110.44
+2026010097,2026-01-02,Laptop,Electronics,Bengaluru,1.0,59673.26
+2026010098,2026-01-24,Notebook,Stationery,,5.0,162.08
+2026010099,2026-01-23,Headphones,Accessories,Bengaluru,4.0,2639.74
+2026010100,2026-01-22,Office Chair,Furniture,Chennai,3.0,7415.28
+2026010101,2026-01-15,Headphones,Accessories,Chennai,3.0,2678.79
+2026010102,2026-01-11,Notebook,Stationery,,2.0,154.19
+2026010103,2026-01-04,Laptop,Electronics,Amritsar,3.0,54756.65
+2026010104,2026-01-07,Office Chair,Furniture,Mumbai,2.0,
+2026010105,2026-01-10,Desk Lamp,Furniture,,4.0,
+2026010106,2026-01-09,Smartphone,Electronics,Bengaluru,5.0,27244.29
+2026010107,2026-01-14,Notebook,Stationery,,3.0,144.85
+2026010108,2026-01-24,Pen Pack,Stationery,Amritsar,5.0,123.66
+2026010109,2026-01-15,Office Chair,Furniture,Ludhiana,2.0,8212.67
+2026010110,2026-01-21,Smartphone,Electronics,Mumbai,4.0,23512.02
+2026010111,2026-01-25,Office Chair,Furniture,Pune,4.0,7411.36
+2026010112,2026-01-03,Desk Lamp,Furniture,Mumbai,1.0,1254.17
+2026010113,2026-01-27,Office Chair,Furniture,Pune,5.0,7419.85
+2026010114,2026-01-23,Smartphone,Electronics,,4.0,25468.41
+2026010115,2026-01-23,Pen Pack,Stationery,Ludhiana,2.0,130.7
+2026010116,2026-01-17,Desk Lamp,Furniture,Mumbai,4.0,1102.81
+2026010117,2026-01-05,Smartphone,Electronics,Ludhiana,,25324.75
+2026010118,2026-01-14,Backpack,Accessories,Bengaluru,4.0,1506.79
+2026010119,2026-01-23,Pen Pack,Stationery,Amritsar,3.0,119.81
+2026010120,2026-01-27,Smartphone,Electronics,Chennai,1.0,
+2026010121,2026-01-03,Desk Lamp,Furniture,Bengaluru,3.0,1237.89
+2026010122,2026-01-22,Pen Pack,Stationery,Bengaluru,2.0,124.11
+2026010123,2026-01-26,Desk Lamp,Furniture,Bengaluru,2.0,1263.01
+2026010124,2026-01-11,Notebook,Stationery,Jalandhar,1.0,144.43
+2026010125,2026-01-05,Pen Pack,Stationery,Mumbai,3.0,130.47
+2026010126,2026-01-11,Desk Lamp,Furniture,Amritsar,3.0,1255.12
+2026010127,2026-01-27,Pen Pack,Stationery,Mumbai,3.0,126.73
+2026010128,2026-01-11,Smartphone,Electronics,Ludhiana,4.0,27433.16
+2026010129,2026-01-27,Notebook,Stationery,Jalandhar,5.0,138.55
+2026010130,2026-01-18,Pen Pack,Stationery,Delhi,3.0,110.93
+2026010131,2026-01-20,Laptop,Electronics,Ludhiana,3.0,49635.33
+2026010132,2026-01-24,Desk Lamp,Furniture,Pune,3.0,1150.89
+2026010133,2026-01-13,Headphones,Accessories,Mumbai,5.0,2400.96
+2026010134,2026-01-22,Desk Lamp,Furniture,,5.0,1106.54
+2026010135,2026-01-25,Laptop,Electronics,Chennai,5.0,52622.99
+2026010136,2026-01-03,Laptop,Electronics,,4.0,60490.15
+2026010137,2026-01-19,Smartphone,Electronics,Bengaluru,5.0,22952.2
+2026010138,2026-01-01,Notebook,Stationery,Delhi,,142.22
+2026010139,2026-01-22,Notebook,Stationery,Ludhiana,5.0,140.95
+2026010140,2026-01-19,Headphones,Accessories,Ludhiana,1.0,2268.08
+2026010141,2026-01-02,Smartphone,Electronics,Pune,5.0,25529.63
+2026010142,2026-01-07,Pen Pack,Stationery,Amritsar,1.0,128.39
+2026010143,2026-01-23,Desk Lamp,Furniture,Ludhiana,4.0,1302.67
+2026010144,2026-01-20,Notebook,Stationery,Delhi,1.0,160.14
+2026010145,2026-01-06,Backpack,Accessories,Bengaluru,3.0,1387.48
+2026010146,2026-01-21,Office Chair,Furniture,Ludhiana,5.0,8208.02
+2026010147,2026-01-05,Backpack,Accessories,Ludhiana,1.0,1570.39
+2026010148,2026-01-08,Laptop,Electronics,Mumbai,5.0,57308.95
+2026010149,2026-01-18,Desk Lamp,Furniture,Ludhiana,4.0,1093.08
+2026010150,2026-01-02,Laptop,Electronics,,4.0,59225.6
+2026010151,2026-01-05,Backpack,Accessories,,1.0,1377.52
+2026010152,2026-01-28,Backpack,Accessories,Mumbai,4.0,1487.57
+2026010153,2026-01-18,Headphones,Accessories,Delhi,1.0,2536.21
+2026010154,2026-01-27,Smartphone,Electronics,Delhi,3.0,24006.71
+2026010155,2026-01-20,Office Chair,Furniture,Delhi,5.0,8238.77
+2026010156,2026-01-05,Smartphone,Electronics,Bengaluru,3.0,25041.76
+2026010157,2026-01-14,Pen Pack,Stationery,Pune,1.0,110.86
+2026010158,2026-01-08,Pen Pack,Stationery,Mumbai,3.0,115.31
+2026010159,2026-01-18,Notebook,Stationery,Pune,3.0,154.04
+2026010160,2026-01-12,Smartphone,Electronics,Pune,3.0,
+2026010161,2026-01-09,Office Chair,Furniture,Jalandhar,3.0,7257.7
+2026010162,2026-01-14,Backpack,Accessories,Ludhiana,3.0,1417.68
+2026010163,2026-01-16,Headphones,Accessories,Mumbai,4.0,2601.0
+2026010164,2026-01-19,Office Chair,Furniture,Amritsar,,7705.94
+2026010165,2026-01-16,Headphones,Accessories,,4.0,2465.71
+2026010166,2026-01-11,Office Chair,Furniture,Chennai,4.0,8020.38
+2026010167,2026-01-25,Office Chair,Furniture,Chennai,3.0,8673.69
+2026010168,2026-01-15,Desk Lamp,Furniture,Amritsar,2.0,1271.97
+2026010169,2026-01-24,Office Chair,Furniture,Ludhiana,1.0,7990.63
+2026010170,2026-01-03,Laptop,Electronics,Chennai,1.0,58761.93
+2026010171,2026-01-08,Laptop,Electronics,Delhi,1.0,53175.43
+2026010172,2026-01-09,Desk Lamp,Furniture,Pune,1.0,1258.25
+2026010173,2026-01-24,Backpack,Accessories,Delhi,2.0,1606.96
+2026010174,2026-01-05,Desk Lamp,Furniture,Bengaluru,1.0,1224.2
+2026010175,2026-01-11,Office Chair,Furniture,Ludhiana,5.0,8733.49
+2026010176,2026-01-22,Backpack,Accessories,Chennai,4.0,1443.29
+2026010177,2026-01-20,Smartphone,Electronics,Pune,4.0,24439.21
+2026010178,2026-01-01,Headphones,Accessories,Chennai,3.0,2354.53
+2026010179,2026-01-05,Backpack,Accessories,Delhi,5.0,1399.77
+2026010180,2026-01-28,Pen Pack,Stationery,,5.0,121.34
+2026010181,2026-01-28,Notebook,Stationery,Mumbai,3.0,139.25
+2026010182,2026-01-11,Notebook,Stationery,Chennai,4.0,137.4
+2026010183,2026-01-13,Laptop,Electronics,Pune,1.0,54662.6
+2026010184,2026-01-06,Headphones,Accessories,Pune,1.0,2703.55
+2026010185,2026-01-07,Desk Lamp,Furniture,Amritsar,3.0,1150.09
+2026010186,2026-01-17,Pen Pack,Stationery,Ludhiana,1.0,119.84
+2026010187,2026-01-07,Headphones,Accessories,Chennai,4.0,2671.79
+2026010188,2026-01-19,Office Chair,Furniture,Chennai,,8272.33
+2026010189,2026-01-02,Office Chair,Furniture,Bengaluru,3.0,7786.57
+2026010190,2026-01-10,Pen Pack,Stationery,Jalandhar,3.0,128.27
+2026010191,2026-01-22,Office Chair,Furniture,Jalandhar,3.0,8563.22
+2026010192,2026-01-26,Backpack,Accessories,Ludhiana,5.0,1526.14
+2026010193,2026-01-10,Backpack,Accessories,Chennai,3.0,1499.65
+2026010194,2026-01-03,Office Chair,Furniture,Pune,5.0,7837.68
+2026010195,2026-01-18,Desk Lamp,Furniture,Ludhiana,2.0,1122.6
+2026010196,2026-01-06,Headphones,Accessories,Mumbai,5.0,2262.41
+2026010197,2026-01-13,Desk Lamp,Furniture,Amritsar,3.0,1153.81
+2026010198,2026-01-01,Office Chair,Furniture,Amritsar,4.0,7644.84
+2026010199,2026-01-18,Office Chair,Furniture,Chennai,4.0,8770.89
+2026010200,2026-01-14,Pen Pack,Stationery,Bengaluru,5.0,126.27
+2026010201,2026-01-21,Office Chair,Furniture,Mumbai,4.0,8741.14
+2026010202,2026-01-25,Backpack,Accessories,Mumbai,4.0,1384.23
+2026010203,2026-01-13,Notebook,Stationery,Pune,4.0,151.59
+2026010204,2026-01-28,Backpack,Accessories,Amritsar,2.0,1645.37
+2026010205,2026-01-21,Notebook,Stationery,Bengaluru,2.0,157.5
+2026010206,2026-01-04,Laptop,Electronics,Mumbai,4.0,49950.42
+2026010207,2026-01-14,Pen Pack,Stationery,Chennai,3.0,131.65
+2026010208,2026-01-28,Headphones,Accessories,Ludhiana,4.0,2455.79
+2026010209,2026-01-03,Desk Lamp,Furniture,Mumbai,5.0,1213.31
+2026010210,2026-01-26,Headphones,Accessories,Amritsar,1.0,2661.29
+2026010211,2026-01-11,Laptop,Electronics,,1.0,50035.68
+2026010212,2026-01-19,Pen Pack,Stationery,Bengaluru,4.0,125.12
+2026010213,2026-01-25,Laptop,Electronics,Delhi,5.0,
+2026010214,2026-01-02,Backpack,Accessories,Ludhiana,4.0,
+2026010215,2026-01-25,Smartphone,Electronics,Pune,3.0,22522.5
+2026010216,2026-01-19,Headphones,Accessories,Chennai,3.0,2264.8
+2026010217,2026-01-26,Desk Lamp,Furniture,Jalandhar,2.0,
+2026010218,2026-01-24,Backpack,Accessories,Chennai,5.0,1454.41
+2026010219,2026-01-09,Pen Pack,Stationery,Delhi,2.0,122.17
