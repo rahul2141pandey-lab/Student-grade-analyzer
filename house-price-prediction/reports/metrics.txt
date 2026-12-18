@@ -1,0 +1,12 @@
+House Price Prediction - Model Evaluation Metrics
+=================================================
+Model: Pipeline(StandardScaler -> LinearRegression)
+Features (6): MedInc, HouseAge, AveRooms, AveOccup, Latitude, Longitude
+Train samples: 16512
+Test samples: 4128
+Random state: 42
+
+Test Set Results (target unit = $100,000s):
+MAE:  0.5015 ($50,153)
+RMSE: 0.6829 ($68,289)
+R2:   0.6441
